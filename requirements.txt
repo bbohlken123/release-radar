@@ -1,0 +1,4 @@
+# The three packages this project needs (uv users: these are also in pyproject.toml)
+anthropic>=2.20.0
+mcp>=2.3.0
+python-dotenv>=1.2.4
