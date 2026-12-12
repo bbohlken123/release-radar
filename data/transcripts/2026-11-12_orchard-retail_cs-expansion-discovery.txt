@@ -1,0 +1,46 @@
+ACCOUNT: Orchard Retail Group
+OPPORTUNITY: OPP-1005 (Orchard - Customer Success Expansion)
+DATE: 2026-11-12
+CALL TYPE: Expansion discovery
+DURATION: 42 minutes
+PARTICIPANTS:
+  Kevin Tran, VP Customer Success (Orchard Retail Group)
+  Jasmine Cole, Director of Enterprise Accounts, CS (Orchard Retail Group)
+  Ravi Shah, IT Collaboration Lead (Orchard Retail Group)
+  Aisha Bello, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Aisha Bello (Beacon): Kevin, thanks for setting this up. Your sales team has been live for over a year, so we wanted to understand what customer success needs.
+
+[00:08] Kevin Tran (Orchard): Happy to. I've watched the sales team use Beacon and I'm jealous. My CSMs manage our franchise and wholesale partners, about 300 accounts, and they're flying blind before every call.
+
+[00:20] Jasmine Cole (Orchard): Here's a real example. Last month I walked into a renewal call with one of our biggest wholesale partners and opened with expansion. Ten minutes in, they told me they had four open support tickets about late shipments. I had no idea. That was a bad call.
+
+[00:36] Jordan Reyes (Beacon): Where do those tickets live today?
+
+[00:38] Jasmine Cole (Orchard): Zendesk. And my CSMs live in Beacon and Salesforce. Nobody opens Zendesk before a call. So what I want is simple: when I open an account in Beacon, show me the open tickets right there, next to the calls and emails. Ideally the AI summary mentions them too.
+
+[00:54] Kevin Tran (Orchard): That's the number one thing. If CSMs see support context before every call, that alone is worth the expansion.
+
+[01:01] Jordan Reyes (Beacon): Understood. Today we don't pull Zendesk tickets into the timeline. I'll take that to product.
+
+[01:07] Kevin Tran (Orchard): Second thing is Ravi's area.
+
+[01:10] Ravi Shah (Orchard): Yeah. CS runs almost everything in Microsoft Teams, while sales is mostly on Zoom. When we tested Beacon on Teams last quarter, the recording bot missed a lot of meetings. Our partners join from their own Teams tenants, and I think that's where it failed. We also had to deploy an add-in, which my security team didn't love.
+
+[01:30] Jordan Reyes (Beacon): Do you have a sense of how many meetings it missed?
+
+[01:33] Ravi Shah (Orchard): In our test, roughly one in ten. For CS, where we might only meet a partner once a quarter, missing one in ten is not acceptable.
+
+[01:42] Kevin Tran (Orchard): So for budget: I have money approved for next fiscal year, starting in February. But I won't spend it unless Teams recording is reliable and my CSMs can see support context. Those are my two must-haves.
+
+[01:54] Aisha Bello (Beacon): That's really clear. Anything that's a nice-to-have?
+
+[01:57] Jasmine Cole (Orchard): Health scores would be nice eventually, but we have something homegrown. Not a blocker.
+
+[02:03] Aisha Bello (Beacon): Great. We'll come back with options on both must-haves.
+
+[02:07] Kevin Tran (Orchard): Sounds good. And if anything is in early testing, we're happy to be a guinea pig. We'd rather help shape it.
+
+[END OF TRANSCRIPT]

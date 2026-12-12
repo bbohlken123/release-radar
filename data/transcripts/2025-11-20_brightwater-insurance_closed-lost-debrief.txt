@@ -1,0 +1,39 @@
+ACCOUNT: Brightwater Insurance
+OPPORTUNITY: OPP-1008 (Brightwater - AI Sales Assistant)
+DATE: 2025-11-20
+CALL TYPE: Decision call
+DURATION: 27 minutes
+PARTICIPANTS:
+  Neil Patel, Head of Sales Technology (Brightwater Insurance)
+  Sofia Marchetti, VP Distribution Sales (Brightwater Insurance)
+  Maria Chen, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Maria Chen (Beacon): Neil, Sofia, thanks for the time. We know you're close to a decision.
+
+[00:05] Neil Patel (Brightwater): We are, and I want to explain our reasoning, because this one was close.
+
+[00:10] Sofia Marchetti (Brightwater): My agents and brokers loved the call summaries. That's not the issue.
+
+[00:15] Neil Patel (Brightwater): The issue is strategy. Our CIO has made Microsoft Copilot the one AI assistant for the company. Every team is being told: don't buy another AI tool with its own chat window. Bring the data to Copilot.
+
+[00:29] Jordan Reyes (Beacon): So you'd want Beacon's call and deal data available inside Copilot.
+
+[00:33] Neil Patel (Brightwater): Exactly. A broker manager should be able to ask Copilot, "What did this agency say about our new term life product last month?" and get an answer from your call data. Without another login.
+
+[00:45] Jordan Reyes (Beacon): Today we have an API, and customers have built custom integrations, but there's no out-of-the-box way to connect to Copilot.
+
+[00:53] Neil Patel (Brightwater): Right, and my team doesn't have the engineers to build and maintain a custom integration. Corvo showed us a connector that works with Copilot today. It's basic, but it works.
+
+[01:04] Sofia Marchetti (Brightwater): I'd rather have your product. But I can't fight the CIO's AI strategy.
+
+[01:09] Maria Chen (Beacon): Understood. If we had a standard way to bring Beacon data into Copilot, would that reopen the conversation?
+
+[01:15] Neil Patel (Brightwater): Yes. Specifically, something based on a standard like MCP that our Copilot can connect to, and that respects permissions so a broker only sees their own agencies. If you get there, call me. Corvo's contract is two years, but we can add tools for specific teams.
+
+[01:30] Sofia Marchetti (Brightwater): And I'd pilot it with my top distribution team.
+
+[01:34] Maria Chen (Beacon): That's really clear. Thank you both.
+
+[END OF TRANSCRIPT]

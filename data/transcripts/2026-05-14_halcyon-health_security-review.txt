@@ -1,0 +1,58 @@
+ACCOUNT: Halcyon Health
+OPPORTUNITY: OPP-1001 (Halcyon Health - Revenue Intelligence)
+DATE: 2026-05-14
+CALL TYPE: Security and legal review
+DURATION: 38 minutes
+PARTICIPANTS:
+  Dr. Priya Raman, VP Revenue Operations (Halcyon Health)
+  Marcus Webb, Chief Information Security Officer (Halcyon Health)
+  Elena Torres, Associate General Counsel (Halcyon Health)
+  Maria Chen, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Maria Chen (Beacon): Thanks everyone for making time. Priya, I know you've been carrying this internally, so we appreciate you pulling Marcus and Elena in.
+
+[00:09] Priya Raman (Halcyon): Of course. I'll be honest up front, the sales team loves what they saw in the pilot. My job today is to get us through security and legal, because that's where these things die here.
+
+[00:21] Marcus Webb (Halcyon): Right. So I read your SOC 2 report and the security whitepaper. The encryption story is fine. My concern is narrower. Our reps talk to clinic administrators and sometimes those administrators read out patient details on the call. A date of birth, a diagnosis, sometimes a member ID. Once that's recorded and transcribed, you're storing protected health information.
+
+[00:44] Jordan Reyes (Beacon): That's a fair concern. Today, admins can exclude specific meetings from recording, and reps can stop a recording mid-call.
+
+[00:53] Marcus Webb (Halcyon): That depends on a rep remembering to hit stop at the right second. That's not a control, that's a hope. Do you redact PHI automatically, before it's stored?
+
+[01:04] Jordan Reyes (Beacon): Not automatically today. It's on the roadmap, but I don't have a committed date I can give you.
+
+[01:11] Marcus Webb (Halcyon): Okay. Then the second question is for Elena.
+
+[01:15] Elena Torres (Halcyon): If there's any chance PHI lands in your system, we need a Business Associate Agreement. That's not optional for us. Will Beacon sign a BAA?
+
+[01:24] Maria Chen (Beacon): I checked with our legal team before the call. Right now we don't sign BAAs. I know that's not what you want to hear.
+
+[01:32] Elena Torres (Halcyon): It's not, but I appreciate the straight answer. Without a BAA, I can't approve this. That's where I land.
+
+[01:40] Priya Raman (Halcyon): Is there any workaround? Could we record only internal calls?
+
+[01:46] Marcus Webb (Halcyon): Then you lose most of the value, Priya. The whole point was coaching on customer calls.
+
+[01:52] Priya Raman (Halcyon): Yeah. That's true.
+
+[01:58] Marcus Webb (Halcyon): For what it's worth, Corvo told us they'll sign a BAA and they redact automatically. I'm not saying their product is better, the team clearly preferred yours. But they clear my bar and you don't, today.
+
+[02:11] Maria Chen (Beacon): Understood. Would it help if we came back once redaction and a BAA are available?
+
+[02:17] Priya Raman (Halcyon): Honestly, yes. Corvo's contract would be one year. If you solve those two things, I'd want to hear about it before our renewal conversation with them. Keep me posted.
+
+[02:28] Elena Torres (Halcyon): Same from my side. If you get a BAA template, send it to me directly and I'll turn it around quickly.
+
+[02:36] Jordan Reyes (Beacon): We'll do that. Marcus, beyond redaction, anything else on your list?
+
+[02:41] Marcus Webb (Halcyon): Data residency in the US, which you already have. And I'd want retention controls, but redaction and the BAA are the blockers. Everything else is negotiable.
+
+[02:52] Maria Chen (Beacon): That's really clear, thank you. Priya, I'll follow up with a summary today.
+
+[02:57] Priya Raman (Halcyon): Thanks, Maria. Sorry this isn't the call you wanted.
+
+[03:01] Maria Chen (Beacon): Better to know now. We'll be back.
+
+[END OF TRANSCRIPT]

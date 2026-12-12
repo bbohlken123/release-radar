@@ -1,0 +1,45 @@
+ACCOUNT: Peakline Software
+OPPORTUNITY: OPP-1004 (Peakline - Sales Platform)
+DATE: 2026-04-08
+CALL TYPE: Final negotiation
+DURATION: 24 minutes
+PARTICIPANTS:
+  Ben Hartley, Chief Revenue Officer (Peakline Software)
+  Grace Liu, VP Finance (Peakline Software)
+  Tom Okafor, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Tom Okafor (Beacon): Ben, Grace, thanks for the time. We wanted to walk through the revised proposal.
+
+[00:05] Ben Hartley (Peakline): Before you do, I want to be upfront so we don't waste your time. We're leaning toward Velto.
+
+[00:11] Tom Okafor (Beacon): I appreciate you saying that. Can you share why?
+
+[00:14] Ben Hartley (Peakline): Two reasons. Price, and forecasting. Grace?
+
+[00:18] Grace Liu (Peakline): On price, we have 40 quota-carrying reps. Your Enterprise plan is built for much bigger teams. Even with the discount, we'd be paying for features we won't use for two years. Velto came in about 30% lower per seat.
+
+[00:32] Ben Hartley (Peakline): And forecasting is the bigger one for me. We sell three product lines: our core platform, the analytics add-on, and services. My board wants a forecast by product line. Your forecast rolls up by team and region, which doesn't help me, because every rep sells all three products.
+
+[00:49] Jordan Reyes (Beacon): Right, today a rep submits one number per period, and you can segment by team but not split by product.
+
+[00:56] Ben Hartley (Peakline): Exactly. Velto lets each rep submit a call per product. It's clunky, but it works, and my board meeting is in May.
+
+[01:04] Tom Okafor (Beacon): If we could match Velto's price, would forecasting still be a blocker?
+
+[01:09] Ben Hartley (Peakline): Honestly, yes. Price gets you back in the room. Forecasting by product line is what wins it.
+
+[01:15] Grace Liu (Peakline): And I'd want a plan that fits our size, not a discount on a plan that doesn't. Discounts go away at renewal.
+
+[01:22] Tom Okafor (Beacon): That's fair. Is there a timeline where you'd revisit?
+
+[01:26] Ben Hartley (Peakline): Velto would be a one-year deal. If they don't deliver, I'm open to looking again next spring. I'll be honest, your conversation intelligence was better. My managers preferred it. I just can't run the board meeting on it.
+
+[01:39] Jordan Reyes (Beacon): That's really helpful. If product line forecasting and a right-sized plan both landed, would you want to know?
+
+[01:45] Ben Hartley (Peakline): Yes. Send it to me directly. Don't put me in a nurture sequence.
+
+[01:49] Tom Okafor (Beacon): (laughs) Understood. No sequences.
+
+[END OF TRANSCRIPT]

@@ -1,0 +1,41 @@
+ACCOUNT: Vantage Energy
+OPPORTUNITY: OPP-1006 (Vantage Energy - Sales Team)
+DATE: 2026-08-19
+CALL TYPE: IT security review
+DURATION: 29 minutes
+PARTICIPANTS:
+  Dana Whitfield, Director of Sales (Vantage Energy)
+  Frank Moreau, IT Security Architect (Vantage Energy)
+  Aisha Bello, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Aisha Bello (Beacon): Thanks Frank, Dana. We know the security questionnaire raised a few items, so we wanted to talk them through live.
+
+[00:07] Frank Moreau (Vantage): Appreciate it. Most of your answers were fine. Two items are hard requirements under our vendor standard, and you marked both "roadmap."
+
+[00:16] Jordan Reyes (Beacon): Let's go through them.
+
+[00:18] Frank Moreau (Vantage): First, user provisioning. We're an Okta shop. Every SaaS app with more than 50 users must support SCIM, so when someone leaves, their access is removed automatically. We're a utility, so we're audited on this. Manual deprovisioning is a finding every time.
+
+[00:35] Jordan Reyes (Beacon): Today we support SSO through Okta, but provisioning is manual or through a CSV upload.
+
+[00:41] Frank Moreau (Vantage): Right. SSO without SCIM doesn't pass. Second item: audit logs. I need every admin action, permission change and recording download in our SIEM. We use Splunk. Your admin console shows some of it, but I can't export it.
+
+[00:56] Dana Whitfield (Vantage): Frank, can we get an exception while they build it? My team really needs this. We're losing deals we should win because nobody knows what's happening on calls.
+
+[01:05] Frank Moreau (Vantage): I can't grant an exception on provisioning, Dana. After last year's audit, it's off the table. Audit logs, maybe a 90-day exception with a committed date. But SCIM has to be there on day one.
+
+[01:17] Aisha Bello (Beacon): Understood. We'll get you a firm answer on dates.
+
+[01:21] Dana Whitfield (Vantage): For context, I have budget this fiscal year, which ends in February. If this slips past that, I have to re-request budget, and that's a six-month process.
+
+[01:31] Frank Moreau (Vantage): And just so you know, I'm not trying to block you. If those two items are ready, I'll fast-track the rest of the review. It's maybe two weeks of work on my side.
+
+[01:40] Jordan Reyes (Beacon): That's really helpful. So SCIM is the hard blocker, audit log export is close behind, and then a two-week fast track.
+
+[01:47] Frank Moreau (Vantage): Exactly.
+
+[01:49] Dana Whitfield (Vantage): Please keep me in the loop. I don't want to lose another quarter.
+
+[END OF TRANSCRIPT]

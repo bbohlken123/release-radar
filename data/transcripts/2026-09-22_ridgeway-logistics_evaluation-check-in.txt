@@ -1,0 +1,52 @@
+ACCOUNT: Ridgeway Logistics
+OPPORTUNITY: OPP-1002 (Ridgeway - Americas Sales Team)
+DATE: 2026-09-22
+CALL TYPE: Evaluation check-in
+DURATION: 31 minutes
+PARTICIPANTS:
+  Luis Medina, SVP Sales Americas (Ridgeway Logistics)
+  Camila Souza, Sales Manager, Brazil (Ridgeway Logistics)
+  Hector Ruiz, Sales Manager, Mexico (Ridgeway Logistics)
+  Tom Okafor, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Tom Okafor (Beacon): Luis, Camila, Hector, thanks for joining. We wanted to check in on the pilot and see where things stand.
+
+[00:07] Luis Medina (Ridgeway): Sure. Short version: the US team is getting a lot out of it. Deal reviews are faster, and my managers actually listen to calls now because the summaries tell them where to jump in.
+
+[00:19] Tom Okafor (Beacon): Great to hear. And the LATAM teams?
+
+[00:22] Luis Medina (Ridgeway): That's the problem, and it's why I asked Camila and Hector to join.
+
+[00:27] Camila Souza (Ridgeway): In Brazil, almost all of our calls are in Portuguese. The transcripts come out as nonsense. The summaries are empty or wrong. So my reps don't use it, and I can't coach from it.
+
+[00:39] Hector Ruiz (Ridgeway): Same in Mexico, but in Spanish. And many of our calls switch languages. We start in Spanish with the shipper, then a US logistics manager joins and we go to English. The tool just breaks in the middle.
+
+[00:52] Jordan Reyes (Beacon): That's really helpful detail. Today we support English, and Spanish and Portuguese are on the roadmap. Mixed-language calls are the harder part.
+
+[01:01] Luis Medina (Ridgeway): Here's my issue. Forty percent of my reps sell in Spanish or Portuguese. I'm not going to buy a platform for sixty percent of my team and leave the rest behind. It splits the org, and the LATAM managers already feel like second-class citizens with US tools.
+
+[01:16] Tom Okafor (Beacon): Totally fair. Is there a version where we start with the US team and expand?
+
+[01:21] Luis Medina (Ridgeway): I tried that argument with my CFO. She said, "Come back when it works for the whole Americas org." So, no. I'm pausing this. Not killing it. Pausing.
+
+[01:32] Camila Souza (Ridgeway): If it worked in Portuguese, I'd be the first to sign up, for what it's worth. I love the deal boards.
+
+[01:38] Hector Ruiz (Ridgeway): And if the summary could come out in English for Luis even when the call is in Spanish, that would be amazing. Luis doesn't speak Spanish that well.
+
+[01:46] Luis Medina (Ridgeway): (laughs) It's true.
+
+[01:49] Jordan Reyes (Beacon): Noted. Summaries in the manager's language would be a big deal for you.
+
+[01:54] Luis Medina (Ridgeway): Huge. Also, one more thing for the record: eventually we'll want SAP data in there, shipments by account, but that's a nice-to-have. Language is the blocker.
+
+[02:05] Tom Okafor (Beacon): Understood. What would you need to see to restart?
+
+[02:09] Luis Medina (Ridgeway): Spanish and Portuguese transcription that actually works, including those mixed calls. Show me that on a real Brazil call and I'll restart the evaluation with my CFO in the room.
+
+[02:20] Tom Okafor (Beacon): That's a clear bar. We'll come back when we can show that.
+
+[02:24] Luis Medina (Ridgeway): Good. Don't wait for a perfect launch, either. If it's working, call me.
+
+[END OF TRANSCRIPT]

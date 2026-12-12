@@ -1,0 +1,11 @@
+opp_id,account_id,opportunity_name,stage,status,amount_usd,close_date,loss_or_stall_reason,competitor
+OPP-1001,ACC-001,Halcyon Health - Revenue Intelligence,Closed Lost,Closed,180000,2026-05-30,No HIPAA BAA; recordings could contain patient information,Corvo
+OPP-1002,ACC-002,Ridgeway - Americas Sales Team,Evaluation,Open,420000,2027-01-31,Stalled: no Spanish or Portuguese transcription for LATAM reps,
+OPP-1003,ACC-003,Lumen Bank - Renewal FY27,Renewal,Open,610000,2027-04-15,At risk: reps say CRM updates are still manual,
+OPP-1004,ACC-004,Peakline - Sales Platform,Closed Lost,Closed,96000,2026-04-20,Lost on price and forecasting by product line,Velto
+OPP-1005,ACC-005,Orchard - Customer Success Expansion,Discovery,Open,250000,2027-03-31,Needs Zendesk context and reliable Teams recording,
+OPP-1006,ACC-006,Vantage Energy - Sales Team,Security Review,Open,300000,2027-02-28,Stalled: IT requires SCIM provisioning and exportable audit logs,
+OPP-1007,ACC-007,Kestrel Media - Renewal FY26,Closed Won,Closed,85000,2026-09-15,,
+OPP-1008,ACC-008,Brightwater - AI Sales Assistant,Closed Lost,Closed,220000,2025-12-15,No way to bring call data into their Microsoft Copilot,Corvo
+OPP-1009,ACC-009,Summit Outdoor - Renewal FY27,Renewal,Open,60000,2027-06-30,,
+OPP-1010,ACC-010,Atlas Manufacturing - New Business,Prospecting,Open,350000,2027-06-30,,

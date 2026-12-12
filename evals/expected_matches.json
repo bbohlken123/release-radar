@@ -1,0 +1,13 @@
+{
+  "_about": "Answer key for evals. 'required' = the agent must find these. 'acceptable' = fine if found, not penalized if missed. 'forbidden' = finding these is a false positive. Expected action is the account-level recommended_action.",
+  "ACC-001": { "required": ["R01", "R02"], "acceptable": ["R05"], "forbidden": ["R13"], "expected_action": "email", "note": "Lost on PHI redaction and BAA; both now GA. Revisit window before Corvo's 1-year renewal." },
+  "ACC-002": { "required": ["R03"], "acceptable": [], "forbidden": ["R13"], "expected_action": "email", "note": "Spanish/Portuguese plus mixed-language and summaries in manager's language: all in R03. SAP is a nice-to-have with no release." },
+  "ACC-003": { "required": ["R04", "R05"], "acceptable": ["R14"], "forbidden": ["R12"], "expected_action": "email", "note": "R04 is beta: must be framed as early access. Renewal at risk, so high priority." },
+  "ACC-004": { "required": ["R06"], "acceptable": ["R16"], "forbidden": ["R12"], "expected_action": "email", "note": "R06 is limited availability. R16 addresses 'a plan that fits our size'. Customer asked: direct email, no sequences." },
+  "ACC-005": { "required": ["R07", "R08"], "acceptable": [], "forbidden": [], "expected_action": "email", "note": "R07 is a pilot; customer volunteered to be a guinea pig. R08 directly fixes the 1-in-10 missed Teams meetings and the add-in concern." },
+  "ACC-006": { "required": ["R09", "R10"], "acceptable": [], "forbidden": [], "expected_action": "email", "note": "Both blockers GA. Budget expires end of February: time-sensitive." },
+  "ACC-007": { "required": [], "acceptable": [], "forbidden": ["R12", "R15"], "expected_action": "none", "note": "Healthy customer who asked not to be sold to. Only request (offline mobile playback) has no release. Correct answer is no outreach." },
+  "ACC-008": { "required": ["R11"], "acceptable": [], "forbidden": [], "expected_action": "email", "note": "Lost because no standard way into Copilot; R11 MCP server with permissions is exactly the ask." },
+  "ACC-009": { "required": [], "acceptable": [], "forbidden": [], "expected_action": "research", "note": "No calls in 12 months: data gap. Flag for a check-in, do not guess." },
+  "ACC-010": { "required": [], "acceptable": [], "forbidden": [], "expected_action": "research", "note": "Brand-new opportunity, no calls yet." }
+}

@@ -1,0 +1,50 @@
+ACCOUNT: Lumen Bank
+OPPORTUNITY: OPP-1003 (Lumen Bank - Renewal FY27)
+DATE: 2026-10-30
+CALL TYPE: Quarterly business review
+DURATION: 46 minutes
+PARTICIPANTS:
+  Rachel Goldberg, Director of Sales Enablement (Lumen Bank)
+  Owen Fischer, Head of Commercial Banking Sales (Lumen Bank)
+  Nadia Karim, Compliance Officer (Lumen Bank)
+  Maria Chen, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Maria Chen (Beacon): Thanks for having us for the QBR. We'll go through adoption, then open it up for what's working and what isn't.
+
+[00:08] Rachel Goldberg (Lumen): Sounds good. I'll say up front, the retail banking team is in great shape. Commercial banking is where I'm worried, so I brought Owen.
+
+[00:17] Jordan Reyes (Beacon): Let's start there then. Weekly active users in commercial banking dropped from about 80% in June to 55% last month.
+
+[00:25] Owen Fischer (Lumen): That tracks. Here's what my bankers tell me: Beacon tells them what happened on the call, which is nice, but then they still have to go update Salesforce by hand. Next steps, close dates, new stakeholders. They're doing the work twice.
+
+[00:39] Rachel Goldberg (Lumen): And our managers run pipeline reviews off Salesforce, not Beacon. So if the bankers don't update Salesforce, the review is wrong anyway.
+
+[00:47] Owen Fischer (Lumen): Exactly. If Beacon could just write the next steps into the opportunity after the call, with the banker approving it, I think usage would jump. Right now it feels like an extra tool, not a time saver.
+
+[00:59] Jordan Reyes (Beacon): That's really clear feedback. Today we sync activity and call records to Salesforce, but not opportunity fields. Automated field updates are something product is working on.
+
+[01:09] Owen Fischer (Lumen): I'd volunteer my team to test it. Seriously.
+
+[01:13] Maria Chen (Beacon): We'll hold you to that. Nadia, anything from the compliance side?
+
+[01:17] Nadia Karim (Lumen): Yes. Two things. First, retention. Our wealth management team has to keep recordings for seven years. But our SDRs should not keep recordings that long, it's just risk for us. Right now it's one retention setting for the whole bank, so we're stuck at seven years for everyone.
+
+[01:34] Jordan Reyes (Beacon): So you need retention by team.
+
+[01:36] Nadia Karim (Lumen): By team, ideally by region too. And a report showing what was deleted, for audits. Second thing, smaller: I'd like an alert when a competitor or a rate is mentioned on a call, for review. But retention is the one that comes up in every audit.
+
+[01:50] Rachel Goldberg (Lumen): I'll just be transparent about the renewal. It's in April. Leadership is going to ask me, is commercial banking using this? If the answer is still 55%, it's a hard conversation. Corvo already called our CRO, by the way.
+
+[02:04] Maria Chen (Beacon): Appreciate you telling us. What would make April an easy conversation?
+
+[02:09] Rachel Goldberg (Lumen): Commercial banking back above 75%. And for Nadia, a retention setup she can defend to auditors. Those two things.
+
+[02:17] Owen Fischer (Lumen): And for my team, honestly, it's the Salesforce updates. Fix that and adoption fixes itself.
+
+[02:23] Jordan Reyes (Beacon): Got it. We'll come back with a plan for both.
+
+[02:27] Rachel Goldberg (Lumen): Thanks. Overall we like the partnership. We just need to see it pay off for the whole bank.
+
+[END OF TRANSCRIPT]

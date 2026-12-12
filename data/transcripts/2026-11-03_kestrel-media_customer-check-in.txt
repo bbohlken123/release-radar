@@ -1,0 +1,30 @@
+ACCOUNT: Kestrel Media
+OPPORTUNITY: OPP-1007 (Kestrel Media - Renewal FY26, closed won)
+DATE: 2026-11-03
+CALL TYPE: Customer check-in
+DURATION: 22 minutes
+PARTICIPANTS:
+  Sam Ortiz, Head of Advertising Sales (Kestrel Media)
+  Tom Okafor, Account Executive (Beacon)
+  Jordan Reyes, Solutions Engineer (Beacon)
+---
+
+[00:00] Tom Okafor (Beacon): Sam, good to see you. Just a regular check-in after the renewal. How's the team doing?
+
+[00:06] Sam Ortiz (Kestrel): Really well, honestly. Twenty-two of my twenty-four sellers use it every week. Our new hires ramp faster because they listen to the top reps' calls in their first month.
+
+[00:17] Jordan Reyes (Beacon): That's great. Anything that's annoying people?
+
+[00:20] Sam Ortiz (Kestrel): One thing. A lot of my sellers commute by train, and they listen to calls on the train. The mobile app needs a connection, and coverage on our commuter line is terrible. If they could download calls and listen offline, they'd use the commute for it.
+
+[00:35] Jordan Reyes (Beacon): Offline playback on mobile. Got it.
+
+[00:38] Sam Ortiz (Kestrel): That's really the only request. Oh, and we're already using deal boards and the coaching features. We built our own scorecards in a spreadsheet, and that's fine for us. Please don't sell me more stuff right now. Budget is locked until next fall.
+
+[00:51] Tom Okafor (Beacon): (laughs) Noted. No pitches.
+
+[00:54] Sam Ortiz (Kestrel): I mean it kindly. You've been great. Just keep doing what you're doing.
+
+[00:58] Tom Okafor (Beacon): Will do. Talk next quarter.
+
+[END OF TRANSCRIPT]

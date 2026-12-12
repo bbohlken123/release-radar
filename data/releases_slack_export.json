@@ -1,0 +1,114 @@
+[
+  {
+    "ts": "2026-11-03T16:02:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R01",
+    "text": ":rocket: *GA: Automatic PII redaction for recordings and transcripts*\nBeacon now detects and redacts personal data (names, dates of birth, account numbers, health details) in call audio and transcripts before they are stored. Admins choose which entity types to redact per team. Available on all Enterprise plans today."
+  },
+  {
+    "ts": "2026-11-03T16:05:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R02",
+    "text": ":shield: *GA: HIPAA Business Associate Agreement now available*\nEnterprise customers in healthcare can now sign a BAA with Beacon. Paired with PII redaction (R01), this unblocks covered entities and their business associates. Legal has a standard BAA template ready; contact Deal Desk."
+  },
+  {
+    "ts": "2026-11-10T15:30:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R03",
+    "text": ":earth_americas: *GA: Transcription and AI summaries in 12 new languages*\nAdded Spanish (Latin America and Spain), Portuguese (Brazil and Portugal), French, German, Italian, Dutch, Japanese, Korean, Hindi, Polish, Swedish and Turkish. Mixed-language calls (e.g. English and Spanish on one call) are supported. Summaries can be generated in the rep's language or the manager's."
+  },
+  {
+    "ts": "2026-11-12T17:15:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R04",
+    "text": ":test_tube: *Beta: AI next steps auto-sync to Salesforce*\nAfter every call, Beacon writes next steps, close-date changes and stakeholders to Salesforce opportunity fields, with rep approval in one click. Beta is open to customers on Salesforce; ask your SE to enroll. Expect GA in Q2 2027."
+  },
+  {
+    "ts": "2026-11-12T17:20:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R05",
+    "text": ":file_cabinet: *GA: Retention policies by team*\nAdmins can now set different recording retention periods per team or region (e.g. 7 years for wealth management, 90 days for SDRs), with automatic deletion and a deletion report for compliance."
+  },
+  {
+    "ts": "2026-11-18T14:00:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R06",
+    "text": ":bar_chart: *Limited availability: Forecast roll-ups by product line*\nForecasts can now be split and rolled up by product line or business unit, not just by team. Each rep can submit a call per product. Limited availability: request access through your account team; broad release planned for Q1 2027."
+  },
+  {
+    "ts": "2026-11-18T14:10:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R07",
+    "text": ":handshake: *Pilot: Zendesk ticket context in the account timeline*\nOpen and recent Zendesk tickets now appear next to calls and emails in each account's timeline, and AI account summaries include support issues. Pilot with 10 customers; looking for CS-led teams to join."
+  },
+  {
+    "ts": "2026-11-24T16:45:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R08",
+    "text": ":video_camera: *GA: New Microsoft Teams recording bot*\nRebuilt Teams recording: no meeting add-in required, joins reliably from calendar invites, and supports Teams webinars and external tenants. Recording success rate in early access went from 91% to 99.4%."
+  },
+  {
+    "ts": "2026-12-01T15:00:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R09",
+    "text": ":key: *GA: SCIM user provisioning for Okta and Microsoft Entra ID*\nUsers and teams are now created, updated and deactivated automatically from your identity provider. Deprovisioned users lose access within minutes."
+  },
+  {
+    "ts": "2026-12-01T15:05:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R10",
+    "text": ":mag: *GA: Admin audit log export*\nEvery admin action, permission change, login and recording download is logged and can be streamed to Splunk, Datadog or any SIEM, or exported as CSV. Retained for 2 years."
+  },
+  {
+    "ts": "2026-12-03T18:00:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R11",
+    "text": ":electric_plug: *GA: Beacon MCP server*\nCustomers can now connect Beacon call and deal data to their own AI assistants (Microsoft Copilot, Claude, ChatGPT Enterprise or in-house agents) through a Model Context Protocol server. Respects Beacon permissions; admins control which data is exposed."
+  },
+  {
+    "ts": "2026-12-03T18:10:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R12",
+    "text": ":trophy: *Beta: AI coaching scorecards*\nManagers can build scorecards (e.g. discovery quality, next-step clarity) and AI scores every call against them. Beta for Enterprise plans."
+  },
+  {
+    "ts": "2026-12-05T16:00:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R13",
+    "text": ":crescent_moon: *GA: Dark mode in the web app*\nBy popular demand. Toggle it under Settings > Appearance."
+  },
+  {
+    "ts": "2026-12-08T15:20:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R14",
+    "text": ":rotating_light: *GA: Deal risk alerts in Slack*\nReps and managers get a Slack message when a deal shows risk signals: no activity in 14 days, a champion goes quiet, a competitor is mentioned, or the close date slips twice."
+  },
+  {
+    "ts": "2026-12-08T15:25:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R15",
+    "text": ":clapper: *Beta: Highlight reels for enablement*\nTurn the best moments from top reps' calls into short reels for onboarding. Beta."
+  },
+  {
+    "ts": "2026-12-09T17:00:00Z",
+    "channel": "#product-releases",
+    "user": "Beacon Product Marketing",
+    "release_id": "R16",
+    "text": ":label: *Pricing: New Growth plan for teams of 25 to 75 sellers*\nIncludes recording, transcription, deal boards and forecasting at a lower per-seat price than Enterprise, with annual contracts. Forecast roll-ups by product line (R06) are included once generally available."
+  }
+]

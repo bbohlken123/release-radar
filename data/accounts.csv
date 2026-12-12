@@ -1,0 +1,11 @@
+account_id,account_name,industry,employees,relationship,account_owner,primary_contact,contact_title,contact_email,last_call_date,notes
+ACC-001,Halcyon Health,Healthcare SaaS,1200,Closed lost (prospect),Maria Chen,Dr. Priya Raman,VP Revenue Operations,priya.raman@halcyonhealth.example,2026-05-14,Lost on security and compliance; strong champion in RevOps
+ACC-002,Ridgeway Logistics,Freight and logistics,5000,Open opportunity (stalled),Tom Okafor,Luis Medina,SVP Sales Americas,luis.medina@ridgewaylogistics.example,2026-09-22,40% of reps sell in Spanish or Portuguese
+ACC-003,Lumen Bank,Financial services,8000,Customer (renewal in 5 months),Maria Chen,Rachel Goldberg,Director of Sales Enablement,rachel.goldberg@lumenbank.example,2026-10-30,Renewal Apr 2027; adoption dipping in commercial banking team
+ACC-004,Peakline Software,B2B software,600,Closed lost (prospect),Tom Okafor,Ben Hartley,CRO,ben.hartley@peakline.example,2026-04-08,Lost to Velto; 40 quota-carrying reps across 3 product lines
+ACC-005,Orchard Retail Group,Retail,15000,Customer (expansion opportunity),Aisha Bello,Kevin Tran,VP Customer Success,kevin.tran@orchardretail.example,2026-11-12,Sales team live since 2025; CS team expansion in discovery
+ACC-006,Vantage Energy,Utilities,3000,Open opportunity (stalled),Aisha Bello,Dana Whitfield,Director of Sales,dana.whitfield@vantageenergy.example,2026-08-19,Stuck in IT security review
+ACC-007,Kestrel Media,Media and publishing,400,Customer (healthy),Tom Okafor,Sam Ortiz,Head of Advertising Sales,sam.ortiz@kestrelmedia.example,2026-11-03,High adoption; renewed early in Sept
+ACC-008,Brightwater Insurance,Insurance,2500,Closed lost (prospect),Maria Chen,Neil Patel,Head of Sales Technology,neil.patel@brightwater.example,2025-11-20,Lost because no way to bring call data into their Copilot
+ACC-009,Summit Outdoor Co,Retail,900,Customer (healthy),Aisha Bello,Jenna Park,Sales Operations Manager,jenna.park@summitoutdoor.example,,No recorded calls in the last 12 months
+ACC-010,Atlas Manufacturing,Manufacturing,7000,Open opportunity (early),Tom Okafor,Greg Lindqvist,VP Sales,greg.lindqvist@atlasmfg.example,,Opportunity created last week; no calls yet
